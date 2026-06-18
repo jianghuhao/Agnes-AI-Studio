@@ -1,4 +1,4 @@
-name = "agnes-ai-studio"
+name = "agnes"
 main = "worker.js"
 compatibility_date = "2026-06-06"
 
